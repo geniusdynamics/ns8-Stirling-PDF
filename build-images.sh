@@ -19,7 +19,7 @@ reponame="stirlingpdf"
 corepack_version=0.36.0
 
 # renovate: datasource=docker packageName=docker.io/stirlingtools/stirling-pdf
-SPDF_VERSION=2.14.3
+SPDF_VERSION=3.5.0
 
 # Create a new empty container image
 container=$(buildah from scratch)
